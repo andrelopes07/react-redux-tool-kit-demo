@@ -1,10 +1,12 @@
-import { Counter, CounterContainer } from "./components/Counter";
+import ClassCounter from "./components/ClassCounter";
+import FunctionalCounter from "./components/FunctionalCounter";
+
 
 function App() {
 	return (
 		<>
-			<Counter />
-			<CounterContainer />
+			<ClassCounter />
+			<FunctionalCounter />
 		</>
 	);
 }
