@@ -1,12 +1,12 @@
-import { Counter, CounterContainer } from './components/Counter';
+import { Counter, CounterContainer } from "./components/Counter";
 
 function App() {
-  return (
-    <>
-      <Counter />
-      <CounterContainer />
-    </>
-  );
+	return (
+		<>
+			<Counter />
+			<CounterContainer />
+		</>
+	);
 }
 
 export default App;
