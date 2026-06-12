@@ -3,7 +3,7 @@ import { connect } from "react-redux";
 
 import classes from "./Counter.module.css";
 
-class ClassCounter extends PureComponent {
+class Counter extends PureComponent {
 	incrementHandler() {
 		this.props.increment();
 	}
@@ -67,6 +67,6 @@ const CounterContainer = connect(
 		decrease: () => dispatch({ type: "decrease", amount: 10 }),
 		toggle: () => dispatch({ type: "toggle" }),
 	}),
-)(ClassCounter);
+)(Counter);
 
 export default CounterContainer;
