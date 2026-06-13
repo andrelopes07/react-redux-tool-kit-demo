@@ -13,11 +13,8 @@ function App() {
 		<>
 			<Header />
 
-			{!isAuthenticated 
-				? <Auth/>
-			  : <UserProfile />
-			}
-			
+			{!isAuthenticated ? <Auth /> : <UserProfile />}
+
 			<ClassCounter />
 			<FunctionalCounter />
 		</>

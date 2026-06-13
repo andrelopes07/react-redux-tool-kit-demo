@@ -1,4 +1,4 @@
-import { createSlice  } from "@reduxjs/toolkit";
+import { createSlice } from "@reduxjs/toolkit";
 
 const initialCounterState = {
 	counter: 0,
@@ -24,7 +24,7 @@ const counterSlice = createSlice({
 		toggleCounter(state) {
 			state.showCounter = !state.showCounter;
 		},
-	}
+	},
 });
 
 export const counterActions = counterSlice.actions;

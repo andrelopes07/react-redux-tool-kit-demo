@@ -1,4 +1,4 @@
-import { createSlice  } from "@reduxjs/toolkit";
+import { createSlice } from "@reduxjs/toolkit";
 
 const initialAuthState = {
 	isAuthenticated: false,
@@ -14,7 +14,7 @@ const authSlice = createSlice({
 		logout(state) {
 			state.isAuthenticated = false;
 		},
-	}
+	},
 });
 
 export const authActions = authSlice.actions;
