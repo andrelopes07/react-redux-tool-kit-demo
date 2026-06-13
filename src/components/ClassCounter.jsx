@@ -1,6 +1,8 @@
 import { PureComponent } from "react";
 import { connect } from "react-redux";
 
+import { counterActions } from "../store/counter";
+
 import classes from "./Counter.module.css";
 
 class Counter extends PureComponent {
@@ -57,15 +59,15 @@ class Counter extends PureComponent {
 
 const CounterContainer = connect(
 	(state) => ({
-		counter: state.counter,
-		showCounter: state.showCounter,
+		counter: state.counter.counter,
+		showCounter: state.counter.showCounter,
 	}),
 	(dispatch) => ({
-		increment: () => dispatch({ type: "increment" }),
-		increase: () => dispatch({ type: "increase", amount: 10 }),
-		decrement: () => dispatch({ type: "decrement" }),
-		decrease: () => dispatch({ type: "decrease", amount: 10 }),
-		toggle: () => dispatch({ type: "toggle" }),
+		increment: () => dispatch(counterActions.increment()),
+		increase: () => dispatch(counterActions.increase(10)),
+		decrement: () => dispatch(counterActions.decrement()),
+		decrease: () => dispatch(counterActions.decrease(10)),
+		toggle: () => dispatch(counterActions.toggleCounter()),
 	}),
 )(Counter);
 

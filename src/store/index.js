@@ -1,40 +1,13 @@
-import { createStore } from "redux";
+import { configureStore } from "@reduxjs/toolkit";
 
-const initialState = {
-	counter: 0,
-	showCounter: true,
-};
+import authReducer from "./auth";
+import counterReducer from "./counter";
 
-const counterReducer = (state = initialState, action) => {
-	switch (action.type) {
-		case "increment":
-			return {
-				...state,
-				counter: state.counter + 1,
-			};
-		case "increase":
-			return {
-				...state,
-				counter: state.counter + action.amount,
-			};
-		case "decrement":
-			return {
-				...state,
-				counter: state.counter - 1,
-			};
-		case "decrease":
-			return {
-				...state,
-				counter: state.counter - action.amount,
-			};
-		case "toggle":
-			return {
-				...state,
-				showCounter: !state.showCounter,
-			};
-		default:
-			return state;
-	}
-};
+const store = configureStore({
+	reducer: {
+		counter: counterReducer,
+		auth: authReducer,
+	},
+});
 
-export const store = createStore(counterReducer);
+export default store;
